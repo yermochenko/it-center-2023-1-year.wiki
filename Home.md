@@ -6,6 +6,6 @@
 
 ## Примеры
 
-1. [Пример вывода сообщения в консоль](https://github.com/yermochenko/it-center-2023-1-year/tree/main/example-01-console-output)
+1. [Пример вывода сообщения в консоль](https://github.com/yermochenko/it-center-2023-1-year/tree/main/example-01-console-output/src/Main.java)
 
-2. [Пример ввода с клавиатуры и вычисления выражений](https://github.com/yermochenko/it-center-2023-1-year/tree/main/example-02-expression-calculator)
+2. [Пример ввода с клавиатуры и вычисления выражений](https://github.com/yermochenko/it-center-2023-1-year/tree/main/example-02-expression-calculator/src/Main.java)
