@@ -25,4 +25,4 @@
 
 ## Пример
 
-[Пример проверки условий (проверка хода шахматных фигур)](https://github.com/yermochenko/it-center-2023-2-year/tree/main/example-03-boolean-expression-chess/src/Main.java)
+[Пример проверки условий (проверка хода шахматных фигур)](https://github.com/yermochenko/it-center-2023-1-year/tree/main/example-03-boolean-expression-chess/src/Main.java)
